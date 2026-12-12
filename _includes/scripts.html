@@ -1,8 +1,9 @@
 
-<!-- 祥安生命：全站共用 JavaScript -->
+<!-- 祥安生命全站共用 JavaScript -->
 
 <script>
 document.addEventListener('DOMContentLoaded', function () {
+
     // 手機選單
     const menuToggle = document.querySelector('.menu-toggle');
     const mobileMenu = document.querySelector('.mobile-menu');
@@ -11,17 +12,17 @@ document.addEventListener('DOMContentLoaded', function () {
         menuToggle.addEventListener('click', function () {
             mobileMenu.classList.toggle('active');
 
-            const expanded =
+            const isExpanded =
                 menuToggle.getAttribute('aria-expanded') === 'true';
 
             menuToggle.setAttribute(
                 'aria-expanded',
-                String(!expanded)
+                String(!isExpanded)
             );
         });
     }
 
-    // 手機選單點擊連結後自動關閉
+    // 點擊選單連結後關閉手機選單
     if (mobileMenu) {
         mobileMenu.querySelectorAll('a').forEach(function (link) {
             link.addEventListener('click', function () {
@@ -33,5 +34,6 @@ document.addEventListener('DOMContentLoaded', function () {
             });
         });
     }
+
 });
 </script>
