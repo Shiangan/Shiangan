@@ -1,17 +1,39 @@
-<!DOCTYPE html>
-<html lang="zh-TW">
-<head>
-  {% include head.html %}
-</head>
-<body>
-  {% include header.html %}
 
-  <main id="main-content">
-    {{ content }}
-  </main>
+<!-- 祥安生命全站共用 JavaScript -->
 
-  {% include footer.html %}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
 
-  {% include scripts.html %}
-</body>
-</html>
+    // 手機選單
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mobileMenu = document.querySelector('.mobile-menu');
+
+    if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener('click', function () {
+            mobileMenu.classList.toggle('active');
+
+            const isExpanded =
+                menuToggle.getAttribute('aria-expanded') === 'true';
+
+            menuToggle.setAttribute(
+                'aria-expanded',
+                String(!isExpanded)
+            );
+        });
+    }
+
+    // 點擊選單連結後關閉手機選單
+    if (mobileMenu) {
+        mobileMenu.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                mobileMenu.classList.remove('active');
+
+                if (menuToggle) {
+                    menuToggle.setAttribute('aria-expanded', 'false');
+                }
+            });
+        });
+    }
+
+});
+</script>
