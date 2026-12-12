@@ -1,0 +1,37 @@
+
+<!-- 祥安生命：全站共用 JavaScript -->
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    // 手機選單
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mobileMenu = document.querySelector('.mobile-menu');
+
+    if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener('click', function () {
+            mobileMenu.classList.toggle('active');
+
+            const expanded =
+                menuToggle.getAttribute('aria-expanded') === 'true';
+
+            menuToggle.setAttribute(
+                'aria-expanded',
+                String(!expanded)
+            );
+        });
+    }
+
+    // 手機選單點擊連結後自動關閉
+    if (mobileMenu) {
+        mobileMenu.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                mobileMenu.classList.remove('active');
+
+                if (menuToggle) {
+                    menuToggle.setAttribute('aria-expanded', 'false');
+                }
+            });
+        });
+    }
+});
+</script>
