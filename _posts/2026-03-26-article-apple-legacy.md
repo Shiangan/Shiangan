@@ -3,6 +3,7 @@ layout: post
 title: "【2026 數位遺囑指南】iPhone 遺產聯絡人設定教學：給家人開啟回憶的最後一把鑰匙"
 date: 2026-03-26 09:00:00 +0800
 category: 操作手冊
+permalink: /article-apple-legacy.html
 description: "Apple 遺產聯絡人是什麼？祥安生命手把手教您設定 iPhone 數位遺產。當生命落幕，讓愛的人能合法、順利地繼承您的照片與回憶，避免帳號永久鎖定。"
 image: /images/blog-apple-legacy-guide.jpg
 tags: ["iPhone技巧", "Apple遺產聯絡人", "數位遺產", "回憶傳承"]
@@ -23,19 +24,19 @@ faqs:
 
     <h2 id="concept">什麼是 Apple 遺產聯絡人？</h2>
     <p>這是 Apple 在 iOS 15.2 之後推出的重要功能。它允許您指定一位或多位信任的對象，在您過世後，他們能合法地存取您 iCloud 帳號中的數據（如相片、訊息、備忘錄等），而不需要您的解鎖密碼。</p>
-    
-    
+
+
 
     <h2 id="steps">Step-by-Step 設定流程（2026 最新版）</h2>
     <p>請拿起您的 iPhone，按照以下步驟操作：</p>
-    
+
     <div style="background: #fff; padding: 30px; border-radius: 15px; border: 1px solid #e0ddd7; margin: 30px 0;">
         <ol style="line-height: 2.2;">
             <li><strong>開啟設定：</strong> 進入 iPhone 的<strong>「設定」</strong>，點選最上方的<strong>「個人頭像 (Apple ID)」</strong>。</li>
             <li><strong>安全性設定：</strong> 點選<strong>「登入與安全性」</strong>。</li>
             <li><strong>找到功能：</strong> 向下滑動找到<strong>「遺產聯絡人」</strong>。</li>
             <li><strong>加入對象：</strong> 點擊<strong>「加入遺產聯絡人」</strong>，並通過 FaceID 或密碼驗證身分。</li>
-            <li><strong>傳送密鑰：</strong> 
+            <li><strong>傳送密鑰：</strong>
                 <ul>
                     <li>如果對方是 Apple 用戶，密鑰會自動儲存在他們的帳號中。</li>
                     <li>如果對方非 Apple 用戶，系統會產生一份 <strong>PDF 密鑰</strong>，請務必列印出來交由祥安代為保管或鎖入保險箱。</li>
